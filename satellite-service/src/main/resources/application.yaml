@@ -3,7 +3,7 @@ server:
 
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/krishiai
+    url: jdbc:postgresql://localhost:5432/krishiai_satellite
     username: postgres
     password: root
 
